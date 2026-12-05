@@ -1,0 +1,176 @@
+[
+{
+  "model": "tienda.categoria",
+  "pk": 1,
+  "fields": {
+    "nombre": "Carnes Frias",
+    "descripcion": "Disfruta de nuestra variedad de carnes frías, ideales para preparar deliciosos desayunos, comidas, sándwiches y reuniones familiares. Calidad, frescura y sabor en cada rebanada."
+  }
+},
+{
+  "model": "tienda.categoria",
+  "pk": 2,
+  "fields": {
+    "nombre": "Quesos",
+    "descripcion": "Dale un toque especial a tus comidas con nuestra variedad de quesos, perfectos para compartir y disfrutar en familia."
+  }
+},
+{
+  "model": "tienda.categoria",
+  "pk": 3,
+  "fields": {
+    "nombre": "Lacteos",
+    "descripcion": "En nuestra cremería encontrarás los lácteos ideales para acompañar tus desayunos, comidas y cenas. ¡El sabor que tu familia merece!"
+  }
+},
+{
+  "model": "tienda.producto",
+  "pk": 1,
+  "fields": {
+    "nombre": "Jamon economico",
+    "descripcion": "Delicioso jamón ideal para el consumo diario. Suave, práctico y versátil, perfecto para preparar sándwiches, tortas, sincronizadas, quesadillas y muchos platillos más. ¡Una opción rendidora para cuidar tu bolsillo sin dejar de disfrutar!",
+    "precio": "38.00",
+    "stock": 25,
+    "categoria": 1,
+    "fecha_creacion": "2026-12-05T18:51:14.488Z",
+    "activo": true
+  }
+},
+{
+  "model": "tienda.producto",
+  "pk": 2,
+  "fields": {
+    "nombre": "Jamon de pavo",
+    "descripcion": "Jamón de pavo de sabor suave y delicioso, ideal para quienes buscan una opción práctica y versátil para sus comidas. Perfecto para preparar sándwiches, tortas, ensaladas, sincronizadas y desayunos. ¡Disfruta su rico sabor en cualquier momento del día!",
+    "precio": "60.00",
+    "stock": 20,
+    "categoria": 1,
+    "fecha_creacion": "2026-12-05T18:52:25.052Z",
+    "activo": true
+  }
+},
+{
+  "model": "tienda.producto",
+  "pk": 3,
+  "fields": {
+    "nombre": "Leche",
+    "descripcion": "Leche deliciosa y nutritiva, ideal para acompañar tus desayunos, preparar bebidas, licuados, postres y una gran variedad de recetas. Un producto básico para el hogar, perfecto para disfrutar en cualquier momento del día.",
+    "precio": "30.00",
+    "stock": 10,
+    "categoria": 3,
+    "fecha_creacion": "2026-12-05T18:53:35.706Z",
+    "activo": true
+  }
+},
+{
+  "model": "tienda.producto",
+  "pk": 4,
+  "fields": {
+    "nombre": "Leche entera",
+    "descripcion": "Leche entera de sabor cremoso y delicioso, ideal para quienes disfrutan de una leche con su contenido natural de grasa. Perfecta para acompañar desayunos, preparar licuados, café, cereales, postres y muchas recetas más. ¡Nutrición y sabor para toda la familia!",
+    "precio": "29.00",
+    "stock": 19,
+    "categoria": 3,
+    "fecha_creacion": "2026-12-05T18:54:22.838Z",
+    "activo": true
+  }
+},
+{
+  "model": "tienda.producto",
+  "pk": 5,
+  "fields": {
+    "nombre": "Queso doble crema",
+    "descripcion": "Queso doble crema de textura suave, cremosa y delicioso sabor lácteo. Ideal para untar, acompañar tus comidas, preparar quesadillas, sándwiches, tortas, sincronizadas y una gran variedad de recetas. ¡Dale un toque cremoso y especial a tus platillos favoritos!",
+    "precio": "39.00",
+    "stock": 10,
+    "categoria": 2,
+    "fecha_creacion": "2026-12-05T18:55:08.625Z",
+    "activo": true
+  }
+},
+{
+  "model": "tienda.producto",
+  "pk": 6,
+  "fields": {
+    "nombre": "Queso fresco",
+    "descripcion": "Queso fresco de sabor suave y delicioso, con una textura firme y fácil de desmoronar. Ideal para acompañar frijoles, enchiladas, tacos, tostadas, ensaladas y muchos platillos mexicanos. ¡El complemento perfecto para darle más sabor a tus comidas!",
+    "precio": "30.00",
+    "stock": 9,
+    "categoria": 2,
+    "fecha_creacion": "2026-12-05T18:55:43.309Z",
+    "activo": true
+  }
+},
+{
+  "model": "tienda.producto",
+  "pk": 7,
+  "fields": {
+    "nombre": "Queso manchego",
+    "descripcion": "Queso manchego de sabor suave, delicioso y textura cremosa, ideal para derretir y darle un toque especial a tus platillos. Perfecto para preparar sándwiches, hamburguesas, quesadillas, sincronizadas, molletes y mucho más. ¡Disfruta su rico sabor y excelente consistencia en cada bocado!",
+    "precio": "17.00",
+    "stock": 11,
+    "categoria": 2,
+    "fecha_creacion": "2026-12-05T18:56:24.854Z",
+    "activo": true
+  }
+},
+{
+  "model": "tienda.producto",
+  "pk": 8,
+  "fields": {
+    "nombre": "Queso panela",
+    "descripcion": "Queso panela de sabor suave y fresco, con una textura firme, ligera y deliciosa. Ideal para disfrutar en ensaladas, tortas, sándwiches, tacos o a la plancha. Una excelente opción para complementar tus comidas con un toque de sabor y frescura. ¡Perfecto para toda la familia!",
+    "precio": "37.00",
+    "stock": 14,
+    "categoria": 2,
+    "fecha_creacion": "2026-12-05T18:57:15.151Z",
+    "activo": true
+  }
+},
+{
+  "model": "tienda.producto",
+  "pk": 9,
+  "fields": {
+    "nombre": "Queso parmesano",
+    "descripcion": "Queso parmesano de sabor intenso y delicioso, con un toque ligeramente salado y textura ideal para rallar o espolvorear. Perfecto para acompañar pastas, ensaladas, pizzas, sopas y una gran variedad de platillos. ¡Dale a tus recetas un toque especial de sabor",
+    "precio": "29.00",
+    "stock": 14,
+    "categoria": 2,
+    "fecha_creacion": "2026-12-05T18:58:09.981Z",
+    "activo": true
+  }
+},
+{
+  "model": "tienda.cliente",
+  "pk": 1,
+  "fields": {
+    "nombre": "Renata",
+    "email": "renata321@gmail.com",
+    "telefono": "5562325975",
+    "direccion": "Avenida Hidalgo #48, Colonia San Miguel.",
+    "fecha_registro": "2026-12-05T18:48:02.330Z"
+  }
+},
+{
+  "model": "tienda.cliente",
+  "pk": 2,
+  "fields": {
+    "nombre": "Brittany",
+    "email": "brittany37@gmail.com",
+    "telefono": "5569873549",
+    "direccion": "Calle Reforma #145, Colonia La Loma.",
+    "fecha_registro": "2026-12-05T18:48:37.619Z"
+  }
+},
+{
+  "model": "tienda.cliente",
+  "pk": 3,
+  "fields": {
+    "nombre": "Jazmin",
+    "email": "jazmin0410@gmail.com",
+    "telefono": "5568641236",
+    "direccion": "Calle Los Pinos #125, Colonia Centro.",
+    "fecha_registro": "2026-12-05T18:49:10.868Z"
+  }
+}
+]
